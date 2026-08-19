@@ -9,12 +9,20 @@
   <!--استعداعاء مكتبة tailwindcss-->
   <script src="../Tailwind Css/tailwind.js"></script>
 
+
   <!--استدعاء ملف css الاضافي-->
 
+  
   <style type="text/tailwindcss">
     @theme {
       --color-clifford: #06202b;
       --color-derk_white : #e0dfdfe3;
+      --color-new_color1 : #92EEFF;
+      --color-new_color2 : #F2F2F2;
+      --color-new_color3 : #2196F3;
+      --color-new_color4 : #0D47A1;
+      --color-new_color5 : #1B4EF5;
+      --color-new_color6 : #2C2C2C;
     }
     /*
     none
@@ -22,13 +30,13 @@
     */
   </style>
 
-<body class="bg-clifford ">
+<body class="bg-new_color6"  id="body">
     
-    <nav class="bg-indigo-400 p-4 sticky top-0 transition ">
+    <nav class="bg-new_color1 p-4 sticky top-0 transition ">
 
       <div class=" flex items-center justify-between space-x-10">
        
-       <h1 class="text-indigo-900 text-3xl font-bold">موقع الانترنت</h1>
+       <h1 class="text-new_color4 text-3xl font-bold">موقع الانترنت</h1>
     
        
         <div class="text-white text-center font-bold hidden md:block ">
@@ -36,12 +44,12 @@
             <a href="" class="p-1 transition hover:border-b-3 hover:py-5 hover:text-derk_white border-white">الرئيسية</a>
             <a href="" class="p-1 transition hover:border-b-3 hover:py-5 hover:text-derk_white border-white">العروض</a>
             <a href=""class="p-1 transition  hover:border-b-3 hover:py-5 hover:text-derk_white border-white">خدماتنا</a>
-            <a href=""  class=" bg-indigo-800 mx-4 p-2 transition rounded-lg text-center  hover:bg-indigo-950  hover:text-indigo-300 shadow-md">تسجيل الدخول</a>
+            <a href=""  class=" bg-new_color5 mx-4 p-2 transition rounded-lg text-center  hover:bg-blue-800  hover:text-new_color2 shadow-md">تسجيل الدخول</a>
 
             </div>
         <div  class="  md:hidden block text-white text-center">
 
-           <button  id="menu-toggle" onclick="go()" class=" p-0 transition  py-2 hover:text-derk_white border-white">
+           <button  id="menu-toggle" onclick="go()" class=" p-0 transition  py-2 hover:text-derk_white border-white cursor-pointer">
                       <!-- أيقونة الفتح -->
                         <svg  id="icon-open"  xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 block">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9h16.5m-16.5 6.75h16.5" />
@@ -62,15 +70,58 @@
           <a href="" class="p-1  transition hover:text-derk_white">الرئيسية</a>
             <a href="" class="p-1  transition hover:text-derk_white">العروض</a>
             <a href=""class="p-1  transition hover:text-derk_white ">خدماتنا</a>
-             <a href=""  class=" bg-indigo-300 mx-2  p-2 transition rounded-lg text-center  hover:bg-indigo-950  hover:text-indigo-300 px-6 shadow-md">تسجيل الدخول</a>
+             <a href=""  class=" bg-new_color5 mx-2  p-2 transition rounded-lg text-center  hover:bg-blue-800  hover:text-new_color2 shadow-md">تسجيل الدخول</a>
         </div>
 
 
 
     </nav>
 
+
+
  <div class="h-299 ">
-  <div class="h-50 bg-indigo-200">
+  <div class="h-max bg-new_color2">
+
+
+
+
+<!--new tgrbo 1 grid-->
+
+
+
+
+
+   <div class="grid md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 p-4 gap-4 ">
+
+    <div class="bg-new_color3 p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 1</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر الأول.</p>
+    </div>
+    <div class="bg-new_color3 p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 2</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر الثاني.</p>
+    </div>
+    <div class="bg-new_color3 p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 3</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر الثالث.</p>
+    </div>
+    <div class="bg-new_color3 p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 4</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر الرابع.</p>
+    </div>
+    <div class="bg-new_color3  p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 5</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر الخامس.</p>
+    </div>
+    <div class="bg-new_color3 p-4 rounded-lg shadow-md">
+      <h2 class="text-white text-xl font-bold mb-2">العنوان 6</h2>
+      <p class="text-white">هذا هو المحتوى الخاص بالعنصر السادس.</p>
+    </div>
+  </div>
+
+
+
+
     </div>
   </div>
   <script src="scrpet.js"></script>
